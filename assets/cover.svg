@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1120" height="222" viewBox="0 0 1120 222" role="img" aria-labelledby="name">
+  <title id="name">zbioii · Gameplay and Engine Tools</title>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="0.14">
+      <stop stop-color="#0b182c"/><stop offset="1" stop-color="#113949"/>
+    </linearGradient>
+    <linearGradient id="top" x1="0" y1="0" x2="1" y2="0.7">
+      <stop stop-color="#8ef1db"/><stop offset="1" stop-color="#33b8ae"/>
+    </linearGradient>
+    <linearGradient id="fade">
+      <stop stop-color="white" stop-opacity="0"/><stop offset="0.64" stop-color="white"/>
+    </linearGradient>
+    <mask id="f"><rect width="1120" height="222" fill="url(#fade)"/></mask>
+    <pattern id="grid" width="92" height="46" patternUnits="userSpaceOnUse" x="14" y="12">
+      <path d="M0 23 46 0 92 23 46 46Z" stroke="#76e6d9" stroke-opacity="0.2" fill="none"/>
+    </pattern>
+    <g id="block" stroke="#65d5c9" stroke-linejoin="round" stroke-width="1.4">
+      <path d="M0 0 46 23 46 56 0 33Z" fill="#115864"/>
+      <path d="M46 23 92 0 92 33 46 56Z" fill="#0b3347"/>
+      <path d="M0 0 46 -23 92 0 46 23Z" fill="#237e83"/>
+    </g>
+    <g id="cross" fill="none" stroke="#92f3dc" stroke-width="2">
+      <path d="M-6 0H6M0-6V6"/>
+    </g>
+  </defs>
+  <rect width="1120" height="222" rx="14" fill="url(#bg)"/>
+  <rect width="1120" height="222" rx="14" fill="url(#grid)" mask="url(#f)"/>
+  <g fill="#f3f8ff" font-family="Arial, Helvetica, sans-serif">
+    <text x="54" y="119" font-size="90" font-weight="700" letter-spacing="-4">zbioii</text>
+    <text x="58" y="171" fill="#8de8d9" font-size="22" font-family="Consolas, 'Courier New', monospace" font-weight="bold" letter-spacing="3.6">GAMEPLAY / ENGINE TOOLS</text>
+  </g>
+  <g transform="translate(704 54)">
+    <path d="M-46 46 138 -46 322 46 138 138Z" fill="#123046" stroke="#5795a5" stroke-dasharray="6 6" stroke-width="1.4"/>
+    <use xlink:href="#block" x="92" y="-10"/>
+    <use xlink:href="#block" x="46" y="13"/><use xlink:href="#block" x="138" y="13"/>
+    <use xlink:href="#block" x="0" y="36"/><use xlink:href="#block" x="92" y="36"/><use xlink:href="#block" x="184" y="36"/>
+    <use xlink:href="#block" x="46" y="59"/><use xlink:href="#block" x="138" y="59"/>
+    <use xlink:href="#block" x="92" y="82"/>
+    <path d="M92 36V-7M184 36V-7M138 59V16" stroke="#a1fff1" stroke-width="1.6" stroke-dasharray="4 4"/>
+    <g stroke="#c3fff4" stroke-linejoin="round" stroke-width="1.5">
+      <path d="M92 -7 138 16V50L92 27Z" fill="#2faba6"/>
+      <path d="M138 16 184 -7V27L138 50Z" fill="#177482"/>
+      <path d="M92 -7 138 -30 184 -7 138 16Z" fill="url(#top)"/>
+    </g>
+    <path d="M117 -7 138 -17.5 159 -7 138 3.5Z" fill="#133d50"/>
+    <path d="M129 -7 138 -11.5 147 -7 138 -2.5Z" fill="#ffca78"/>
+    <g fill="none" stroke="#ffca78" stroke-width="2.4">
+      <path d="M-46 46 -92 69 -46 92 0 69Z M230 -23 276 -46 322 -23 276 0Z"/>
+    </g>
+    <use xlink:href="#cross" x="-46" y="0"/><use xlink:href="#cross" x="322" y="92"/>
+  </g>
+</svg>
