@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="336" viewBox="0 0 360 336" role="img" aria-labelledby="tit">
+  <title id="tit">Texture baking · schematic of brush samples on a render target</title>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1"><stop stop-color="#102137"/><stop offset="1" stop-color="#12434e"/></linearGradient>
+    <linearGradient id="top" x1="0" x2="1" y2=".6"><stop stop-color="#1b5b69"/><stop offset="1" stop-color="#16354d"/></linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" stroke="#90d5d9" stroke-opacity=".22" fill="none"/></pattern>
+    <pattern id="pix" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" stroke="#81efe2" stroke-opacity=".5" stroke-width="1.25" fill="none"/></pattern>
+  </defs>
+  <rect width="360" height="336" rx="14" fill="url(#background)"/>
+  <rect width="360" height="336" rx="14" fill="url(#grid)"/>
+  <g stroke-width="3" stroke-linejoin="round">
+    <path d="M30 216l150 -82 150 82 -150 81Z" stroke="#6babc7" fill="#14324a"/>
+    <path d="M30 186l150 -82 150 82 -150 81Z" stroke="#4cd1bf" fill="#175161"/>
+    <path d="M30 145l150 -81 150 81 -150 81Z" stroke="#90efe1" fill="url(#top)"/>
+    <g transform="matrix(.75 .405 -.75 .405 180 64)">
+      <rect width="200" height="200" fill="url(#pix)"/>
+      <path d="M20 140H60V120H100V100H120V60H140V40H180" fill="none" stroke="#7cf7dc" stroke-width="18" stroke-linejoin="round" stroke-linecap="round"/>
+      <rect x="162" y="23" width="35" height="34" fill="#fcb567" stroke="#fee1a0"/>
+    </g>
+    <path d="M263 152V84" stroke="#ffc98a" stroke-dasharray="6 6"/>
+    <path d="M242 64l21 11 21-11v20l-21 11-21-11Z" fill="#bd7144" stroke="#ffd091"/>
+    <path d="M242 64l21-11 21 11-21 11Z" fill="#ffca77" stroke="#ffe3a2"/>
+    <path d="M62 59h20M72 49v20M288 257h16m-8-8v16" stroke="#91dcd9" stroke-linecap="round"/>
+  </g>
+</svg>
