@@ -1,26 +1,30 @@
 ![zbioii · Gameplay 与引擎工具](./assets/cover.svg)
 
-我用 C++ 做游戏开发。本科毕设时，我写了一个小型 2D 引擎，用横版动作游戏验证碰撞、动画和战斗。现在我主要在 Unreal Engine 5 里做玩法系统和编辑器工具。
+我主要用 Unreal Engine 5 和 C++ 做玩法系统与编辑器工具。我的本科毕业设计是一个小型 2D 引擎，我用它做了一款横版动作游戏，验证组件、碰撞和动画如何配合。
 
 ## [AshlandFarm](https://github.com/zbioii/AshlandFarm)　·　UE5 俯视角原型
 
-<a href="https://github.com/zbioii/AshlandFarm/blob/main/docs/06_性能优化/08_Perspective_透视裁切.md"><img align="right" width="26%" src="https://raw.githubusercontent.com/zbioii/AshlandFarm/main/docs/screenshots/perspective_cut.png" alt="屋顶沿相机到角色的视线局部溶解"></a>
+<a href="https://github.com/zbioii/AshlandFarm/blob/main/docs/06_性能优化/08_Perspective_透视裁切.md"><img align="right" width="21%" src="https://raw.githubusercontent.com/zbioii/AshlandFarm/main/docs/screenshots/perspective_cut.png" alt="屋顶沿相机到角色的视线局部溶解"></a>
 
-**屋顶挡住角色时，能不能只切开挡住视线的那一块？**
+**屋顶已经消失，准星为什么还会打在屋顶上？**
 
-Lua 把相机位置和角色焦点传给材质，材质再按像素裁切屋顶。画面里能看见角色以后，准星射线却仍可能打在已经看不见的屋顶上。为此，我又把裁切范围用在了准星判定里。
+材质裁掉了挡住角色的像素，屋顶的碰撞体却还在。我让准星也按相同的几何范围判断命中点。客户端能瞄准以后，服务端如何判定命中仍是一个独立的问题。
 
-[遮挡与准星判定](https://github.com/zbioii/AshlandFarm/blob/main/docs/06_性能优化/08_Perspective_透视裁切.md) · [插件运行记录](https://github.com/zbioii/AshlandFarm/blob/main/docs/07_工具链/插件运行时验收.md) · [联机排查](https://github.com/zbioii/AshlandFarm/blob/main/docs/02_联机同步/联机跑通操作手册.md)
+[遮挡与准星判定](https://github.com/zbioii/AshlandFarm/blob/main/docs/06_性能优化/08_Perspective_透视裁切.md) · [插件验收记录](https://github.com/zbioii/AshlandFarm/blob/main/docs/07_工具链/插件运行时验收.md) · [联机排查](https://github.com/zbioii/AshlandFarm/blob/main/docs/02_联机同步/联机跑通操作手册.md)
 
 <br clear="right">
 
 ## [SilkSong1.0](https://github.com/zbioii/SilkSong1.0)　·　C++ 2D 引擎
 
-**一次下劈命中，碰撞组件和游戏逻辑各做什么？**
+<a href="https://github.com/zbioii/SilkSong1.0"><img align="right" width="21%" src="./assets/overlap.svg" alt="攻击框与目标重叠后，角色向上反弹的示意图"></a>
 
-动画事件生成攻击框，引擎检测重叠。命中敌人后，玩法层让角色反弹并结算伤害。攻击框到期后由 `World` 统一回收。
+**角色下劈后弹了起来，敌人就一定扣血了吗？**
 
-[主循环](https://github.com/zbioii/SilkSong1.0/blob/master/SilkSong/Source/Engine/Core/game.cpp#L71-L102) → [碰撞检测](https://github.com/zbioii/SilkSong1.0/blob/master/SilkSong/Source/Engine/Components/Collider.cpp#L147-L176) → [攻击反馈](https://github.com/zbioii/SilkSong1.0/blob/master/SilkSong/Source/Project/AttackBox.cpp#L46-L67) → [对象回收](https://github.com/zbioii/SilkSong1.0/blob/master/SilkSong/Source/Engine/Core/World.cpp#L83-L91)
+碰撞组件报告重叠后，角色先反弹，再请求结算伤害。敌人如果还在受击保护期内，就会跳过扣血。沿着这次攻击，可以看到引擎和玩法各自做了什么。
+
+[主循环](https://github.com/zbioii/SilkSong1.0/blob/master/SilkSong/Source/Engine/Core/game.cpp#L71-L102) → [碰撞检测](https://github.com/zbioii/SilkSong1.0/blob/master/SilkSong/Source/Engine/Components/Collider.cpp#L147-L176) → [攻击反馈](https://github.com/zbioii/SilkSong1.0/blob/master/SilkSong/Source/Project/AttackBox.cpp#L46-L67) → [受击保护](https://github.com/zbioii/SilkSong1.0/blob/master/SilkSong/Source/Project/Enemy.cpp#L93-L115)
+
+<br clear="right">
 
 ---
 
