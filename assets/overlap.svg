@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="336" viewBox="0 0 360 336" role="img" aria-labelledby="tit">
+  <title id="tit">AttackBox · collider overlap and rebound</title>
+  <defs>
+    <linearGradient id="sky" x1="0" x2="0.8" y1="0" y2="1"><stop stop-color="#11263d"/><stop offset="1" stop-color="#104551"/></linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" stroke="#90d5d9" stroke-opacity=".22" fill="none"/></pattern>
+    <pattern id="hit" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(32)"><path d="M4 0V12" stroke="#ffe0a4" stroke-width="5"/></pattern>
+    <linearGradient id="tile" x2="0" y2="1"><stop stop-color="#287675"/><stop offset="1" stop-color="#124450"/></linearGradient>
+  </defs>
+  <rect width="360" height="336" rx="14" fill="url(#sky)"/>
+  <rect width="360" height="336" rx="14" fill="url(#grid)"/>
+  <g stroke-linejoin="round" stroke-linecap="round" fill="none">
+    <path d="M0 252H95V276H360V336H0Z" fill="url(#tile)"/>
+    <path stroke="#439f9e" stroke-width="2" d="M0 259H88V283H360M24 260V301H0M48 260V307H96V335M120 285V310H168V335M216 285V321M264 285V309H330V335M306 285V306"/>
+    <path stroke="#7ee8d2" stroke-width="4" d="M0 252H95V276H360"/>
+    <path d="M40 48H19V69M320 48H341V69" stroke="#7ab4c0" stroke-width="2.5" transform="translate(0 -25)"/>
+    <path d="M40 43Q74 37 97 120L105 143" stroke="#7399b5" stroke-dasharray="6 10" stroke-width="4"/>
+    <path d="M137 142Q175 47 290 47M266 31L292 47L268 64" stroke="#6ce9ce" stroke-width="6"/>
+    <rect x="83" y="106" width="52" height="92" rx="26" fill="#11535d" stroke="#affcec" stroke-width="4"/>
+    <path d="M99 143H119M109 133V153" stroke="#affcec" stroke-width="4"/>
+    <rect x="176" y="183" width="102" height="91" rx="16" stroke="#ffba72" stroke-width="4.5" fill="#885643"/>
+    <path d="M240 228h19m-9-9v18" stroke="#ffe2a9" stroke-width="4"/>
+    <path d="M126 136H225V231H126Z" fill="#2eefc3" fill-opacity=".17" stroke="#64f4d3" stroke-width="3" stroke-dasharray="8 5"/>
+    <path d="M176 199Q176 183 192 183H225V231H176Z" fill="url(#hit)"/>
+    <path d="M163 171L151 156M178 164L177 147M155 186L141 183" stroke="#fff0c7" stroke-width="4"/>
+  </g>
+</svg>
